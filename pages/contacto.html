@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Sobre el proyecto y contacto | Antes de Compartir</title>
+    </head>
+    <body>
+        <header class="encabezado-sitio">
+            <a class="logo" href="../index.html">Antes de Compartir</a>
+            <nav class="menu">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="tipos.html">Tipos</a></li>
+                    <li><a href="detectar.html">Cómo detectarlas</a></li>
+                    <li><a href="casos-en-chile.html">Casos en Chile</a></li>
+                    <li><a href="ponte-a-prueba.html">Ponte a prueba</a></li>
+                    <li><a href="herramientas.html">Herramientas</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <header class="encabezado-pagina">
+                <h1>Sobre este proyecto</h1>
+                <figure>
+                    <img src="../img/contacto.svg" alt="Ilustración de un sobre de carta y un avión de papel" />
+                    <figcaption>Cuéntanos si te llegó un mensaje sospechoso.</figcaption>
+                </figure>
+            </header>
+            <!--El proyecto-->
+            <section>
+                <h2>Por qué hicimos este sitio</h2>
+                <p>Antes de Compartir es el proyecto final de Cristian para el Curso de Desarrollo Web de Coderhouse.</p>
+                <p>Nació de una idea simple: las noticias falsas se frenan cuando cada persona se toma un minuto para revisar lo que recibe.</p>
+                <p>Los casos reales de este sitio vienen de medios y verificadores chilenos. Cada caso tiene un enlace a su fuente.</p>
+            </section>
+            <!--Formulario-->
+            <section>
+                <h2>¿Te llegó algo sospechoso?</h2>
+                <p>Cuéntanos qué te llegó o déjanos un comentario sobre el sitio.</p>
+                <form class="formulario">
+                    <div class="campo">
+                        <label for="nombre">Tu nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej.: Camila" required>
+                    </div>
+                    <div class="campo">
+                        <label for="correo">Tu correo</label>
+                        <input type="email" id="correo" name="correo" placeholder="nombre@correo.cl" required>
+                    </div>
+                    <div class="campo">
+                        <label for="motivo">¿Sobre qué nos escribes?</label>
+                        <select id="motivo" name="motivo">
+                            <option value="mensaje-falso">Quiero avisar de un mensaje falso</option>
+                            <option value="comentario">Comentario sobre el sitio</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="campo">
+                        <label for="enlace">Enlace al mensaje (opcional)</label>
+                        <input type="url" id="enlace" name="enlace" placeholder="https://">
+                    </div>
+                    <div class="campo">
+                        <label for="mensaje">Tu mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos qué te llegó y dónde" required></textarea>
+                    </div>
+                    <button type="submit" class="boton">Enviar mensaje</button>
+                </form>
+                <p>Este formulario es parte de un proyecto de estudio. Si quieres revisar un mensaje ahora, usa los verificadores de la página <a href="herramientas.html">Herramientas</a>.</p>
+            </section>
+        </main>
+        <!--Footer-->
+        <footer class="pie">
+            <p>© 2026 Antes de Compartir · Proyecto final del Curso de Desarrollo Web de Coderhouse.</p>
+            <p><a href="contacto.html" class="activo">Sobre el proyecto y contacto</a></p>
+            <ul class="redes">
+                <li><a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                <li><a href="#" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                <li><a href="#" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            </ul>
+            <p>Todos los casos reales indican de dónde sacamos la información.</p>
+        </footer>
+    </body>
+</html>
